@@ -1,4 +1,9 @@
 from google.cloud import vision
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 client = vision.ImageAnnotatorClient()
 def detect_text(path):
     """Detects text in the file."""
